@@ -19,7 +19,7 @@
     "require": {
         "php": "^8.0",
         "dnadesign/silverstripe-elemental": "^6.0",
-        "sheadawson/silverstripe-dependentdropdownfield": "^3.0",
+        "sheadawson/silverstripe-dependentdropdownfield": "dev-master",
         "silverstripe/framework": "^6.0",
         "silverstripe/blog": "^5.0"
     },
