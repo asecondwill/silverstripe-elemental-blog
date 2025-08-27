@@ -18,10 +18,10 @@
     ],
     "require": {
         "php": "^8.0",
-        "dnadesign/silverstripe-elemental": "^5.0",
+        "dnadesign/silverstripe-elemental": "^6.0",
         "sheadawson/silverstripe-dependentdropdownfield": "^3.0",
-        "silverstripe/framework": "^5.0",
-        "silverstripe/blog": "^4.0"
+        "silverstripe/framework": "^6.0",
+        "silverstripe/blog": "^5.0"
     },
     "require-dev": {
         "silverstripe/recipe-testing": "^3",
